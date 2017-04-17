@@ -96,6 +96,8 @@ tmuxの設定
 - zlib1g-dev
 - libssl-dev
 - libreadline-dev
+- libsqlite3-dev
+- libbz2-dev
 
 各種プログラミング環境整備
 ----------------------
