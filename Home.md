@@ -1,0 +1,147 @@
+Linux環境構築
+============
+**ここに書かれている内容については、内容の一切を保証しません。**
+
+
+環境構築に絶対に必要なパッケージを準備
+----------------------------------
+下記は環境構築に使うので、先にインストールします。
+
+下記は Debian/Ubuntu におけるパッケージ名です。
+ディストロやOSが違う場合は適当に読み替えてください。
+
+- git
+- vim-gtk (Windowsの場合はvim-kaoriya, macOSの場合はbrewでvimを入れる。)
+- zsh
+- tmux
+
+SSH鍵の生成
+-------------------
+
+GitHub, 管理している各サーバに公開鍵を登録します。
+
+``` sh
+$ ssh-keygen -t ed25519
+```
+
+Vim関連のセットアップ
+--------------------
+
+### Vimのバックアップ/UNDO記録用ディレクトリの作成
+
+`dotfiles` に含まれている `.vimrc` は、 バックアップファイルを `~/.vim-backup-undo/backup` に、
+UNDOファイルを `/.vim-backup-undo/undo` 作成します。　これを作成するため、　リポジトリ `dotfiles`
+に含まれている `./make-backup-dir.sh` を実行してください。
+
+### VimにNeoBundleをインストール
+
+1. [Shougo/neobundle.vim](https://github.com/Shougo/neobundle.vim) をインストールします。
+2. コンソールに出てきた内容は無視して、 `~/dotfiles/.vimrc` をホームディレクトリにコピーします。
+3. Vimを起動します。 Install bundles now? と聞かれるので。 `y` と答えます。
+4. パッケージのダウンロードが始まるのでしばらく待ちます。
+5. 終わったら `:q` で抜けます。
+
+
+dotfilesのclone
+----------------
+配置予定のdotfilesをGitHubからcloneし、 `~/dotfiles` に仮置します。
+
+``` sh
+$ git clone git@github.com:rmn31415/dotfiles.git ~/dotfiles
+```
+
+ログインシェルをzshに変更
+-------------------------
+ログインシェルを変更します。 macOSの場合は、システム環境設定からGUIで変更してください。
+Linuxの場合は、下記のようにしてください。 (`rmn_e` は適宜ユーザ名に読み替えてください。)
+
+``` sh
+$ sudo chsh -s /usr/bin/zsh rmn_e
+```
+
+変更後、PCを再起動してください。
+
+
+tmuxの設定
+-------------------------
+
+
+
+何が何でも絶対に必須
+-----------------
+下記は Debian/Ubuntu におけるパッケージ名です。
+ディストロやOSが違う場合は適当に読み替えてください。
+
+- gcc
+- gdb
+- openssh-client
+- nkf
+- sl
+- texlive
+- exfat-fuse
+- exfat-utils
+- firefox
+- chromium-browser
+- pepperflashplugin-nonfree
+- gimp
+- fcitx-mozc
+- mozc-utils-gui
+- xsel
+- p7zip-full (7z)
+- docker.io (CentOSは, epel-releaseを入れてからdocker-ioをインストール)
+
+
+各種プログラミング環境整備
+----------------------
+### Oracle JDKのセットアップ
+※ `jdk1.x.x_xxx` は最新版に読み替えてください。
+
+1. `/opt` 下にディレクトリ `java` を作成します。
+2. [公式](http://www.oracle.com/technetwork/java/javase/downloads)からJDK(`.tar.gz`)をダウンロードします。
+3. ダウンロードしたファイルを `tar xvzf` で `/opt/java` 下に解凍します。 （ パスは `/opt/java/jdk1.x.x_xxx` のようになる。)
+4. `~/.zshrc` の `JAVA_HOME` の設定行と、 `Oracle JDK` の `PATH` の設定行のコメントアウトを解除します。 `JAVA_HOME` については適宜ディレクトリ名を修正してください。
+5. `exec $SHELL -l` してから コマンド `javac`, `java` などが通るか確かめてください。
+
+### anyenv のセットアップ
+まず、 [riywo/anyenv](https://github.com/riywo/anyenv) を `~/.anyenv`にクローンします。
+
+``` sh
+$ git clone https://github.com/riywo/anyenv ~/.anyenv
+```
+
+1. `.zshrc` 中の「PATH ZONE」の「anyenv」のコメントアウトと, 「ANYENV ZONE」のコメントアウトを解除します。
+2. `$ exec $SHELL -l` します。
+3. `anyenv` コマンドが通るか確認します。
+4. `rbenv`, `pyenv`, `ndenv`は非常によく使うので、セットアップします。3つとも同文なので、`__env`と表記します。
+5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
+6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
+7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。
+
+
+
+
+公式からDLする
+---------------
+下記は公式サイトからDLして、インストールしてください。
+
+- Visual Studio Code
+- Slack
+- Eclipse J2EE
+- IntelliJ IDEA Community
+- Atom (任意)
+
+その他のdotfileの調整
+-------------------------
+各dotfileを環境によって合わせる
+
+**要注意!**:
+
+Windows Subsystems for Linux の環境を整備する場合、
+Gitの改行コードを必ずCRLFとし、Windowsの方のGitと同じにしてください!!
+守らないと大変なことになります!!
+
+
+
+プリンタドライバの導入
+-------------------
+環境に合わせてプリンタのドライバを導入する.
