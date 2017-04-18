@@ -75,8 +75,12 @@ tmuxの設定
 
 何が何でも絶対に必須
 -----------------
-下記は Debian/Ubuntu におけるパッケージ名です。
-ディストロやOSが違う場合は適当に読み替えてください。
+
+* 追加予定: CentOS (+EPEL+REMI), OpenSUSE, Arch, Windows (chocolatey)
+
+| 名称 |  Ubuntu  | macOS/homebrew | 
+| --- | -------- | --------------- |
+| GCC | gcc      |                 |
 
 - gcc
 - gdb
