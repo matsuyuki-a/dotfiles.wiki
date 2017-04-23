@@ -102,11 +102,15 @@ tmuxの設定
 
 ### 下記はanyenvで使用
 
-- zlib1g-dev
-- libssl-dev
-- libreadline-dev
-- libsqlite3-dev
-- libbz2-dev
+| 名称 |  Ubuntu  | macOS/homebrew | 
+| --- | -------- | --------------- |
+| zlib | zlib1g-dev | zlib |
+| libssl / OpenSSL | libssl-dev | openssl |
+| libffi | libffi-dev | libffi |
+| libyaml | libyaml-dev | libyaml |
+| libreadline | libreadline-dev | readline |
+| libsqlite3 | libsqlite3-dev | sqlite |
+| libbz2-dev | libbz2-dev | 不要 |
 
 各種プログラミング環境整備
 ----------------------
