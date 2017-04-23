@@ -79,8 +79,12 @@ tmuxの設定
 
 | 名称 |  Ubuntu  | macOS/homebrew | 
 | --- | -------- | --------------- |
-| GCC | gcc      |                 |
-
+| GCC | gcc      | gcc ※ XCodeの「`gcc`」(中身は `clang` ) と区別するためエイリアス設定必要。   |
+| GDB | gdb      | gdb ※ XCodeの「`gdb`」(中身は `lldb` )と区別するためエイリアス設定必要。[さらに要署名](http://qiita.com/takahashim/items/204ffa698afe09bd4e28)。|
+| Make | make    | ※ XCodeから導入可 |
+| autoconf | autoconf | autoconf |
+| automake | automake | automake |
+| nkf | nkf | nkf |
 - gcc
 - gdb
 - openssh-client
