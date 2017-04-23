@@ -88,16 +88,16 @@ tmuxの設定
 | OpenSSH (Client) | openssh-client | ※初期装備 |
 | TeX Live | texlive | ※ [MacTeX](http://www.tug.org/mactex/) を導入してください。 |
 | sl | sl | sl | 
-- texlive
-- exfat-fuse
-- exfat-utils
-- firefox
-- chromium-browser
-- pepperflashplugin-nonfree
-- gimp
-- fcitx-mozc
-- mozc-utils-gui
-- xsel
+| exfat-fuse | exfat-fuse | 不要 |
+| exfat-utils | exfat-utils | 不要 |
+| Firefox | firefox | 直接ダウンロードしてください。 |
+| Chrome / Chromium | chromium-browser | 直接ダウンロードしてください。 |
+| Flash Player | pepperflashplugin-nonfree を導入後、設定作業。 | 直接ダウンロードしてください。 | 
+| Gimp | gimp | 直接ダウンロードしてください。 |
+| Fcitx | fcitx | 不要 |
+| Mozc / Google 日本語入力 | mozc-server fcitx-mozc mozc-utils-gui | 直接ダウンロードしてください。 |
+| xsel | xsel | 不要 |
+
 - p7zip-full (7z)
 - docker.io (CentOSは, epel-releaseを入れてからdocker-ioをインストール)
 
