@@ -81,15 +81,13 @@ tmuxの設定
 | --- | -------- | --------------- |
 | GCC | gcc      | gcc ※ XCodeの「`gcc`」(中身は `clang` ) と区別するためエイリアス設定必要。   |
 | GDB | gdb      | gdb ※ XCodeの「`gdb`」(中身は `lldb` )と区別するためエイリアス設定必要。[さらに要署名](http://qiita.com/takahashim/items/204ffa698afe09bd4e28)。|
-| Make | make    | ※ XCodeから導入可 |
+| Make | make    | ※ XCodeに同梱。 |
 | autoconf | autoconf | autoconf |
 | automake | automake | automake |
 | nkf | nkf | nkf |
-- gcc
-- gdb
-- openssh-client
-- nkf
-- sl
+| OpenSSH (Client) | openssh-client | ※初期装備 |
+| TeX Live | texlive | ※ [MacTeX](http://www.tug.org/mactex/) を導入してください。 |
+| sl | sl | sl | 
 - texlive
 - exfat-fuse
 - exfat-utils
