@@ -28,6 +28,14 @@ GitHub, 管理している各サーバに公開鍵を登録します。
 $ ssh-keygen -t ed25519
 ```
 
+dotfilesのclone
+----------------
+配置予定のdotfilesをGitHubからcloneし、 `~/dotfiles` に仮置します。
+
+``` sh
+$ git clone git@github.com:rmn31415/dotfiles.git ~/dotfiles
+```
+
 Vim関連のセットアップ
 --------------------
 
@@ -44,15 +52,6 @@ UNDOファイルを `/.vim-backup-undo/undo` 作成します。　これを作�
 3. Vimを起動します。 Install bundles now? と聞かれるので。 `y` と答えます。
 4. パッケージのダウンロードが始まるのでしばらく待ちます。
 5. 終わったら `:q` で抜けます。
-
-
-dotfilesのclone
-----------------
-配置予定のdotfilesをGitHubからcloneし、 `~/dotfiles` に仮置します。
-
-``` sh
-$ git clone git@github.com:rmn31415/dotfiles.git ~/dotfiles
-```
 
 ログインシェルをzshに変更
 -------------------------
