@@ -147,9 +147,9 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 ---------------
 下記は公式サイトからDLして、インストールしてください。
 
-- Visual Studio Code
-- Slack
-- Eclipse J2EE
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Slack](https://slack.com/downloads/)
+- [Eclipse](https://www.eclipse.org/downloads/) J2EE
 - IntelliJ IDEA Community
 - Atom (任意)
 
