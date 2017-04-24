@@ -149,7 +149,7 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Slack](https://slack.com/downloads/)
-- [Eclipse](https://www.eclipse.org/downloads/) J2EE
+- [Eclipse](https://www.eclipse.org/downloads/) JavaEE
 - IntelliJ IDEA Community
 - Atom (任意)
 
