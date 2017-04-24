@@ -104,7 +104,7 @@ tmuxの設定
 
 | 名称 |  Ubuntu  | macOS/homebrew | 
 | --- | -------- | --------------- |
-| zlib | zlib1g-dev | zlib |
+| zlib | zlib1g-dev | ※初期装備 |
 | libssl / OpenSSL | libssl-dev | openssl |
 | libffi | libffi-dev | libffi |
 | libyaml | libyaml-dev | libyaml |
