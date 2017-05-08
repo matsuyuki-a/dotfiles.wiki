@@ -36,6 +36,15 @@ dotfilesのclone
 $ git clone git@github.com:rmn31415/dotfiles.git ~/dotfiles
 ```
 
+.gitconfigの配置
+----------------
+
+``` sh
+$ cp ~/dotfiles/.gitconfig ~
+```
+
+名前とメールアドレスを変更する必要がある場合は変更してください。
+
 Vim関連のセットアップ
 --------------------
 
