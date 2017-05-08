@@ -16,7 +16,7 @@ macOSの場合の下準備
 
 - git
 - vim-gtk (Windowsの場合はvim-kaoriya, macOSの場合はbrewでvimを入れる。)
-- zsh
+- zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
 - tmux
 
 SSH鍵の生成
