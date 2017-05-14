@@ -17,6 +17,7 @@ macOSの場合の下準備
 - git
 - vim-gtk (Windowsの場合はvim-kaoriya, macOSの場合はbrewでvimを入れる。)
 - zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
+- zsh-syntax-highlighting
 - tmux
 
 SSH鍵の生成
@@ -76,6 +77,9 @@ $ sudo chsh -s /usr/bin/zsh rmn_e
 
 変更後、PCを再起動してください。
 
+zsh-syntax-highlighiting の設定
+-------------------------------
+`.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
 
 tmuxの設定
 -------------------------
