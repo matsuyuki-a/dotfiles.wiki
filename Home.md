@@ -83,9 +83,14 @@ zsh-syntax-highlighiting の設定
 
 tmuxの設定
 -------------------------
+macOS sierra以上の場合、先に
+``` sh
+$ brew install "reattach-to-user-namespace
+```
+してください。
+
 1. `.tmux.conf` を`~/dotfiles` からホームディレクトリにコピーします。
-2. `.tmux.conf` を開き、ステータスラインの色を好みのものにします。
-3. ターミナルエミュレータが起動時にtmuxを起動するように設定します。
+2. `.tmux.conf` を開き、ステータスラインの色を好みのものにします。macOS sierra以上の場合はreattach〜が書かれている行のコメントを外します。
 
 その他必要なパッケージを導入
 -----------------
