@@ -85,7 +85,7 @@ tmuxの設定
 -------------------------
 macOS sierra以上の場合、先に
 ``` sh
-$ brew install "reattach-to-user-namespace
+$ brew install reattach-to-user-namespace
 ```
 してください。
 
