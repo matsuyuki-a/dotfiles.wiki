@@ -15,7 +15,7 @@ macOSの場合の下準備
 ディストロやOSが違う場合は適当に読み替えてください。
 
 - git
-- vim-gtk (Windowsの場合はvim-kaoriya, macOSの場合はbrewでvimを入れる。)
+- vim-gtk (Windowsの場合はvim-kaoriya, macOSの場合はMacVimを入れる。)
 - zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
 - zsh-syntax-highlighting
 - tmux
