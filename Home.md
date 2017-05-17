@@ -7,6 +7,12 @@ macOSの場合の下準備
 ---------------------------------
 - [homebrew](https://brew.sh/index_ja.html)をインストールしてください
 - [XCode](https://developer.apple.com/jp/xcode/)をインストールしてください。
+- [iterm2](https://www.iterm2.com/)をインストールしてください。
+
+### iterm2 の細かい設定
+IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Mappings` で
+
+Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を `Do Not Remap Modifiers` に指定
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
@@ -187,3 +193,4 @@ Gitの改行コードを必ずCRLFとし、Windowsの方のGitと同じにして
 プリンタドライバの導入
 -------------------
 環境に合わせてプリンタのドライバを導入する.
+
