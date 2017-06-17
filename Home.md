@@ -114,6 +114,7 @@ $ brew install reattach-to-user-namespace
 | OpenSSH (Client) | openssh-client | ※初期装備 |
 | TeX Live | texlive | ※ [MacTeX](http://www.tug.org/mactex/) を導入してください。 |
 | sl | sl | sl | 
+| tig | tig | tig | 
 | exFAT対応 | exfat-fuse exfat-utils | 不要 |
 | Firefox | firefox | 公式からダウンロードしてください。 |
 | Chrome / Chromium | chromium-browser | 公式からダウンロードしてください。 |
