@@ -124,6 +124,7 @@ $ brew install reattach-to-user-namespace
 | xsel | xsel | 不要 |
 | 7zip | p7zip-full | 公式からダウンロードしてください。 |
 | Docker | docker.io | 公式からダウンロードしてください。 |
+| docker-compose | docker-compose | 公式からダウンロードしてください。 |
 | KeePass | keepass2 | 公式からダウンロードしてください。 |
 <!-- (CentOSは, epel-releaseを入れてからdocker-ioをインストール) -->
 
