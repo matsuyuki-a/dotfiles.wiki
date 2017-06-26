@@ -166,7 +166,7 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
 6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
 7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
-
+8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
 
 
 
