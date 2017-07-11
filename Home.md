@@ -25,6 +25,7 @@ Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を `Do Not Remap Modifiers` に指定
 - zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
 - zsh-syntax-highlighting
 - tmux
+- curl
 
 SSH鍵の生成
 -------------------
