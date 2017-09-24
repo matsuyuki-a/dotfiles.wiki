@@ -84,6 +84,9 @@ $ sudo chsh -s /usr/bin/zsh rmn_e
 
 変更後、PCを再起動してください。
 
+## Bash on Windows の場合
+http://qiita.com/yutaszk/items/ca0425456b5027d2ee0e
+
 zsh-syntax-highlighiting の設定
 -------------------------------
 `.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
