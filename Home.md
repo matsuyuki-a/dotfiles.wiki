@@ -172,6 +172,9 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
 8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
 
+#### （参考までに、ビルドに必要なパッケージ一覧）
+- [rbenv, Ruby](https://github.com/rbenv/ruby-build/wiki)
+- [pyenv, Python](https://github.com/pyenv/pyenv/wiki/Common-build-problems)
 
 
 公式からDLする
