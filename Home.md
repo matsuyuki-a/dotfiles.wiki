@@ -131,6 +131,7 @@ $ brew install reattach-to-user-namespace
 | Docker | docker.io | 公式からダウンロードしてください。 |
 | docker-compose | docker-compose | 公式からダウンロードしてください。 |
 | KeePass | keepass2 | 公式からダウンロードしてください。 |
+| language-pack-ja | language-pack-ja | 不要 |
 <!-- (CentOSは, epel-releaseを入れてからdocker-ioをインストール) -->
 
 ### 下記はanyenvで使用
