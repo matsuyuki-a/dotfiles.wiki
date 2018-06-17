@@ -134,6 +134,13 @@ $ brew install reattach-to-user-namespace
 | language-pack-ja | language-pack-ja | 不要 |
 <!-- (CentOSは, epel-releaseを入れてからdocker-ioをインストール) -->
 
+### pepperflashの設定作業 (Linux上Chromeのみ)
+``` sh
+$ sudo update-pepperflashplugin-nonfree --install
+$ sudo update-pepperflashplugin-nonfree --status # 確認
+```
+Chrome で chrome://components/ を開いて Adobe Flash Player があることを確認する
+
 ### 下記はanyenvで使用
 
 | 名称 |  Ubuntu  | macOS/homebrew | 
