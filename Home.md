@@ -213,3 +213,4 @@ Gitの改行コードを必ずCRLFとし、Windowsの方のGitと同じにして
 -------------------
 環境に合わせてプリンタのドライバを導入する.
 
+参考: [EPSONのLinuxドライバ検索](http://download.ebz.epson.net/dsc/search/01/search/?LG2=JA&OSC=LX)
