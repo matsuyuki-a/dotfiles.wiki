@@ -193,9 +193,9 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Slack](https://slack.com/downloads/)
-- [Eclipse](https://www.eclipse.org/downloads/) JavaEE
+- [Discord](https://discordapp.com/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) Community
-- Atom (任意)
+- [Eclipse](https://www.eclipse.org/downloads/) JavaEE (必要に応じて)
 
 その他のdotfileの調整
 -------------------------
