@@ -132,7 +132,7 @@ $ brew install reattach-to-user-namespace
 | docker-compose | docker-compose | 公式からダウンロードしてください。 |
 | KeePass | keepass2 | 公式からダウンロードしてください。 |
 | language-pack-ja | language-pack-ja | 不要 |
-| yarn | [yarn:リポジトリの追加が必要](https://yarnpkg.com/ja/docs/install#debian-stable) | yarn |
+| yarn | [yarn:リポジトリの追加が必要](https://yarnpkg.com/ja/docs/install#debian-stable) | yarn `--without-node` |
 <!-- (CentOSは, epel-releaseを入れてからdocker-ioをインストール) -->
 
 ### pepperflashの設定作業 (Linux上Chromeのみ)
