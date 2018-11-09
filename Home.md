@@ -10,11 +10,10 @@ macOSの場合の下準備
 - [iterm2](https://www.iterm2.com/)をインストールしてください。
 - [Karabiner-Elements](https://pqrs.org/osx/karabiner/)をインストールしてください。
 
-## macOS の細かい入力オプションの変更
+### macOS の細かい入力オプションの変更
 - (トラックパッドを利用する場合) 3本指ドラッグ: 設定→アクセシビリティ→操作→マウスとトラックパッド→トラックパッドオプション 「ドラッグを有効にする」を「3本指のドラッグ」に
 - (スクロール方向変更) 設定→トラックパッド→スクロールとズーム→「スクロールの方向:ナチュラル」をOFF
 - (macの標準のUSキーボードを利用する場合) 「Karabiner-Elements」で「fn」と「Ctrl」を入れ替える設定にしてください。TODO: XMLインポートできるようにする
-
 
 ### iterm2 の細かい設定
 IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Mappings` で
