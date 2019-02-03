@@ -199,6 +199,7 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 下記は公式サイトからDLして、インストールしてください。
 
 - [Visual Studio Code](https://code.visualstudio.com/)
+  - IME切り替えを Alt + `\`` に割り当てている場合、メニューバーの設定を custom -> native に変更すると改善することがあります
 - [Slack](https://slack.com/downloads/)
 - [Discord](https://discordapp.com/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) Community
