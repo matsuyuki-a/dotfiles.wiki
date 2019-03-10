@@ -181,7 +181,7 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 1. `.zshrc` 中の「PATH ZONE」の「anyenv」のコメントアウトと, 「ANYENV ZONE」のコメントアウトを解除します。
 2. `$ exec $SHELL -l` します。
 3. `anyenv` コマンドが通るか確認します。
-4. `rbenv`, `pyenv`, `ndenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
+4. `rbenv`, `pyenv`, `nodenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
 5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
 6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
 7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
