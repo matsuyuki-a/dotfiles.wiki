@@ -47,7 +47,7 @@ dotfilesのclone
 配置予定のdotfilesをGitHubからcloneし、 `~/dotfiles` に仮置します。
 
 ``` sh
-$ git clone git@github.com:rmn31415/dotfiles.git ~/dotfiles
+$ git clone git@github.com:matsuyuki-a/dotfiles.git ~/dotfiles
 ```
 
 .gitconfig, .npmrcの配置
@@ -84,10 +84,10 @@ UNDOファイルを `/.vim-backup-undo/undo` 作成します。　これを作�
 その後、次の手順に従い、ログインシェルを変更します。 
 
 - macOSの場合は、システム環境設定からGUIで変更してください。
-- Linuxの場合は、下記のようにしてください。 (`/usr/bin/zsh` は zshをインストールしたパスに, `rmn_e` は適宜ユーザ名に読み替えてください。)
+- Linuxの場合は、下記のようにしてください。 (`/usr/bin/zsh` は zshをインストールしたパスに, `matsuyuki_a` は適宜ユーザ名に読み替えてください。)
 
 ``` sh
-$ sudo chsh -s /usr/bin/zsh rmn_e
+$ sudo chsh -s /usr/bin/zsh matsuyuki_a
 ```
 
 変更後、PCを再起動してください。
