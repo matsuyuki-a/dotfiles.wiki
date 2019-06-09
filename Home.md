@@ -194,6 +194,12 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 - [pyenv, Python](https://github.com/pyenv/pyenv/wiki/Common-build-problems)
 
 
+### npm のログイン
+``` sh
+$ npm adduser
+```
+して、npmjs.com の ID, パスワード, メールアドレスでログインしてください。
+
 公式からDLする
 ---------------
 下記は公式サイトからDLして、インストールしてください。
