@@ -50,14 +50,16 @@ dotfilesのclone
 $ git clone git@github.com:rmn31415/dotfiles.git ~/dotfiles
 ```
 
-.gitconfigの配置
+.gitconfig, .npmrcの配置
 ----------------
 
 ``` sh
 $ cp ~/dotfiles/.gitconfig ~
+$ cp ~/dotfiles/.npmrc ~
 ```
 
 名前とメールアドレスを変更する必要がある場合は変更してください。
+
 
 Vim関連のセットアップ
 --------------------
