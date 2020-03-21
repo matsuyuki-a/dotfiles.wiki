@@ -3,6 +3,19 @@
 
 **ここに書かれている内容については、内容の一切を保証しません。**
 
+Visual Studio Code
+---------------------------------
+### 通常の場合
+- GUI環境であれば、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
+  - extension: `Remote - SSH` をインストールしてください
+  - extension: `Vim` をインストールしてください
+
+### Windows Subsystem on Linux もしくは Windows から Hyper-V 上の Linux を操作する環境を整備する場合
+- ホストマシンとなるWindowsに、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
+  - extension: `Remote - SSH` をインストールしてください
+  - extension: `Remote - WSL` をインストールしてください
+  - extension: `Vim` をインストールしてください
+
 macOSの場合の下準備
 ---------------------------------
 - [homebrew](https://brew.sh/index_ja.html)をインストールしてください
