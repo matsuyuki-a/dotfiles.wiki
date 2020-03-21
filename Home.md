@@ -3,19 +3,6 @@
 
 **ここに書かれている内容については、内容の一切を保証しません。**
 
-Visual Studio Code
----------------------------------
-### 通常の場合
-- GUI環境であれば、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
-  - extension: `Remote - SSH` をインストールしてください
-  - extension: `Vim` をインストールしてください
-
-### Windows Subsystem on Linux もしくは Windows から Hyper-V 上の Linux を操作する環境を整備する場合
-- ホストマシンとなるWindowsに、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
-  - extension: `Remote - SSH` をインストールしてください
-  - extension: `Remote - WSL` をインストールしてください
-  - extension: `Vim` をインストールしてください
-
 macOSの場合の下準備
 ---------------------------------
 - [homebrew](https://brew.sh/index_ja.html)をインストールしてください
@@ -236,7 +223,21 @@ Windows Subsystems for Linux の環境を整備する場合、
 Gitの改行コードを必ずCRLFとし、Windowsの方のGitと同じにしてください!!
 守らないと大変なことになります!!
 
+Visual Studio Code
+---------------------------------
+### 通常の場合
+- GUI環境であれば、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
+  - extension: `Remote - SSH` をインストールしてください
+  - extension: `Vim` をインストールしてください
+  - dotfiles 内に入り `./install-vscode-settings.sh` を実行してください。
 
+### Windows Subsystem on Linux もしくは Windows から Hyper-V 上の Linux を操作する環境を整備する場合
+- ホストマシンとなるWindowsに、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
+  - extension: `Remote - SSH` をインストールしてください
+  - extension: `Remote - WSL` をインストールしてください
+  - extension: `Vim` をインストールしてください
+  - Windows から Hyper-V 上の Linux を操作する場合は、SSHができるように設定してください
+  - ホストマシンで dotfiles 内の `install-vscode-settings.bat` を実行してください
 
 プリンタドライバの導入
 -------------------
