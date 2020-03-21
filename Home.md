@@ -205,9 +205,6 @@ $ npm adduser
 公式からDLする
 ---------------
 下記は公式サイトからDLして、インストールしてください。
-
-- [Visual Studio Code](https://code.visualstudio.com/)
-  - IME切り替えを Alt + \` に割り当てている場合、メニューバーの設定を custom -> native に変更すると改善することがあります
 - [Slack](https://slack.com/downloads/)
 - [Discord](https://discordapp.com/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) Community
@@ -238,6 +235,9 @@ Visual Studio Code
   - extension: `Vim` をインストールしてください
   - Windows から Hyper-V 上の Linux を操作する場合は、SSHができるように設定してください
   - ホストマシンで dotfiles 内の `install-vscode-settings.bat` を実行してください
+
+### その他
+- IME切り替えを Alt + \` に割り当てている場合、メニューバーの設定を custom -> native に変更すると改善することがあります
 
 プリンタドライバの導入
 -------------------
