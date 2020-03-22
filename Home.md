@@ -8,6 +8,8 @@ macOSの場合の下準備
 - [iterm2](https://www.iterm2.com/)をインストールしてください。
 - [XCode](https://developer.apple.com/jp/xcode/)をインストールしてください。
 - iterm2 を開き `xcode-select --install` を入力し、 XCode の CLT をインストールしてください。
+- iterm2 で `sudo xcodebuild -license` を入力し、 XCode のライセンスに同意してください。
+  - ライセンスが表示されるので、下まで読んで `agree` を入力します。
 - [homebrew](https://brew.sh/index_ja.html)をインストールしてください
 - [Karabiner-Elements](https://pqrs.org/osx/karabiner/)をインストールしてください。
 
