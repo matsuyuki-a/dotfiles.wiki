@@ -5,9 +5,9 @@
 
 macOSの場合の下準備
 ---------------------------------
+- [iterm2](https://www.iterm2.com/)をインストールしてください。
 - [homebrew](https://brew.sh/index_ja.html)をインストールしてください
 - [XCode](https://developer.apple.com/jp/xcode/)をインストールしてください。
-- [iterm2](https://www.iterm2.com/)をインストールしてください。
 - [Karabiner-Elements](https://pqrs.org/osx/karabiner/)をインストールしてください。
 
 ### macOS の細かい入力オプションの変更
