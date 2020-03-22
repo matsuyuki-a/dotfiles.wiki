@@ -19,9 +19,9 @@ macOSの場合の下準備
 - (macの標準のUSキーボードを利用する場合) 「Karabiner-Elements」で「fn」と「Ctrl」を入れ替える設定にしてください。TODO: XMLインポートできるようにする
 
 ### iterm2 の細かい設定
-IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Mappings` で
+IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Bindings` で
 
-Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を `Do Not Remap Modifiers` に指定
+Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を追加し、全て `Do Not Remap Modifiers` に指定
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
