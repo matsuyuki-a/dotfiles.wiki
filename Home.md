@@ -21,7 +21,7 @@ macOSの場合の下準備
 ### iterm2 の細かい設定
 IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Bindings` で
 
-Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を追加し、全て `Do Not Remap Modifiers` に指定
+Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を追加し、この3つを `Do Not Remap Modifiers` に指定
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
