@@ -75,15 +75,38 @@ $ pip install neovim
 ```
 
 ### nodenv のデフォルトインストールのセットアップ
-`dotfiles` リポジトリにある `nodenv` ディレクトリに入り、 `set-default-packages.sh` を実行してください。
-
-これにより、新たにnodenvでnodeをインストールした時に、`default-packages` ファイルで指定された npmパッケージがデフォルトでグローバルインストールされるようになります。
-
-次に、
 ``` sh
-$ nodenv default-packages install --all # これまでにインストールされたnodeのバージョンに対して適用
+$ nodenv default-packages install --all # これまでにインストールされたnodeのバージョンに対して最初からほしいnpmパッケージをインストール
 ```
 を実行してください。
+
+NeoVimのインストール
+---------------------------------
+
+### Linux の場合の事前準備
+`xsel`, `xselect` をインストールしてください。
+
+### インストール
+NeoVim をインストールしてください。
+
+Visual Studio Code
+---------------------------------
+### 通常の場合
+- GUI環境であれば、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
+  - extension: `Remote - SSH` をインストールしてください
+  - extension: `Vim` をインストールしてください
+  - dotfiles 内に入り `./install-vscode-settings.sh` を実行してください。
+
+### Windows Subsystem on Linux もしくは Windows から Hyper-V 上の Linux を操作する環境を整備する場合
+- ホストマシンとなるWindowsに、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
+  - extension: `Remote - SSH` をインストールしてください
+  - extension: `Remote - WSL` をインストールしてください
+  - extension: `Vim` をインストールしてください
+  - Windows から Hyper-V 上の Linux を操作する場合は、SSHができるように設定してください
+  - ホストマシンで dotfiles 内の `install-vscode-settings.bat` を実行してください
+
+### その他
+- IME切り替えを Alt + \` に割り当てている場合、メニューバーの設定を custom -> native に変更すると改善することがあります
 
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
@@ -93,7 +116,6 @@ $ nodenv default-packages install --all # これまでにインストールさ�
 ディストロやOSが違う場合は適当に読み替えてください。
 
 - git
-- vim-gtk (Windowsの場合はvim-kaoriya, macOSの場合はMacVimを入れる。)
 - zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
 - zsh-syntax-highlighting
 - tmux
@@ -200,7 +222,6 @@ $ brew install reattach-to-user-namespace
 | Gimp | gimp | `$ brew cask install gimp` |
 | Fcitx | fcitx | 不要 |
 | Mozc / Google 日本語入力 | mozc-server fcitx-mozc mozc-utils-gui | 公式からダウンロードしてください。 |
-| xsel | xsel | 不要 |
 | 7zip | p7zip-full | 公式からダウンロードしてください。 |
 | Docker | docker.io | 公式からダウンロードしてください。 |
 | docker-compose | docker-compose | 公式からダウンロードしてください。 |
@@ -254,24 +275,7 @@ Windows Subsystems for Linux の環境を整備する場合、
 Gitの改行コードを必ずCRLFとし、Windowsの方のGitと同じにしてください!!
 守らないと大変なことになります!!
 
-Visual Studio Code
----------------------------------
-### 通常の場合
-- GUI環境であれば、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
-  - extension: `Remote - SSH` をインストールしてください
-  - extension: `Vim` をインストールしてください
-  - dotfiles 内に入り `./install-vscode-settings.sh` を実行してください。
 
-### Windows Subsystem on Linux もしくは Windows から Hyper-V 上の Linux を操作する環境を整備する場合
-- ホストマシンとなるWindowsに、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
-  - extension: `Remote - SSH` をインストールしてください
-  - extension: `Remote - WSL` をインストールしてください
-  - extension: `Vim` をインストールしてください
-  - Windows から Hyper-V 上の Linux を操作する場合は、SSHができるように設定してください
-  - ホストマシンで dotfiles 内の `install-vscode-settings.bat` を実行してください
-
-### その他
-- IME切り替えを Alt + \` に割り当てている場合、メニューバーの設定を custom -> native に変更すると改善することがあります
 
 プリンタドライバの導入
 -------------------
