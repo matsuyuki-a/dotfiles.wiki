@@ -83,7 +83,7 @@ $ pip install neovim
 ``` sh
 $ nodenv default-packages install --all # これまでにインストールされたnodeのバージョンに対して適用
 ```
-
+を実行してください。
 
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
