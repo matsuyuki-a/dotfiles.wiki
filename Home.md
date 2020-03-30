@@ -237,18 +237,18 @@ Chrome で chrome://components/ を開いて Adobe Flash Player があること�
 
 
 
-各種プログラミング環境整備
-----------------------
-### Oracle JDKのセットアップ
-※ `jdk1.x.x_xxx` は最新版に読み替えてください。
+
+
+
+OpenJDK のセットアップ
+--------------------------
+※ `jdk-xx` は必要なバージョンに読み替えてください。
 
 1. `/opt` 下にディレクトリ `java` を作成します。
-2. [公式](http://www.oracle.com/technetwork/java/javase/downloads)からJDK(`.tar.gz`)をダウンロードします。
-3. ダウンロードしたファイルを `tar xvzf` で `/opt/java` 下に解凍します。 （ パスは `/opt/java/jdk1.x.x_xxx` のようになる。)
+2. https://jdk.java.net から ほしいバージョンのJDK(`.tar.gz`)をダウンロードします。
+3. ダウンロードしたファイルを `tar xvzf` で `/opt/java` 下に解凍します。 （ パスは `/opt/java/jdk-xx` のようになる。)
 4. `~/.zshrc` の `JAVA_HOME` の設定行と、 `Oracle JDK` の `PATH` の設定行のコメントアウトを解除します。 `JAVA_HOME` については適宜ディレクトリ名を修正してください。
 5. `exec $SHELL -l` してから コマンド `javac`, `java` などが通るか確かめてください。
-
-
 
 ### npm のログイン
 ``` sh
