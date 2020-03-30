@@ -23,6 +23,69 @@ IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Bin
 
 Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を追加し、この3つを `Do Not Remap Modifiers` に指定
 
+anyenv のセットアップ
+----------------------
+anyenv をインストールする前に、下記パッケージをインストールしてください。
+
+| 名称 |  Ubuntu  | macOS/homebrew | 
+| --- | -------- | --------------- |
+| zlib | zlib1g-dev | ※初期装備 |
+| libssl / OpenSSL | libssl-dev | openssl |
+| libffi | libffi-dev | libffi |
+| libyaml | libyaml-dev | libyaml |
+| libreadline | libreadline-dev | readline |
+| libsqlite3 | libsqlite3-dev | sqlite |
+| libbz2-dev | libbz2-dev | 不要 |
+
+#### （参考までに、ビルドに必要なパッケージ一覧）
+- [rbenv, Ruby](https://github.com/rbenv/ruby-build/wiki)
+- [pyenv, Python](https://github.com/pyenv/pyenv/wiki/Common-build-problems)
+
+まず、 [riywo/anyenv](https://github.com/riywo/anyenv) を `~/.anyenv`にクローンします。
+
+### anyenv, nodenv, rbenv, pyenv のセットアップ
+``` sh
+$ git clone https://github.com/riywo/anyenv ~/.anyenv
+```
+
+1. `.zshrc` 中の「PATH ZONE」の「anyenv」のコメントアウトと, 「ANYENV ZONE」のコメントアウトを解除します。
+2. `$ exec $SHELL -l` します。
+3. `anyenv` コマンドが通るか確認します。
+4. `rbenv`, `pyenv`, `nodenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
+5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
+6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
+7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
+8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
+9. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
+10. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
+
+### pyenv-virtualenv のセットアップ
+neovim で使うため、pyenv-virtualenv をセットアップします。
+
+``` sh
+$ git clone https://github.com/pyenv/pyenv-virtualenv.git $(pyenv root)/plugins/pyenv-virtualenv
+# 本来はここで `eval $(pyenv virtualenv-init -)` を zshrc に書き込む必要があるが、すでにdotfilesで準備されているので省略
+$ pyenv virtualenv (インストールしたpython2のバージョン番号) neovim2
+$ pyenv activate neovim2
+$ pip2 install neovim
+
+$ pyenv virtualenv (インストールしたpython3のバージョン番号) neovim3
+$ pyenv activate neovim3
+$ pip install neovim
+```
+
+### nodenv のデフォルトインストールのセットアップ
+`dotfiles` リポジトリにある `nodenv` ディレクトリに入り、 `set-default-packages.sh` を実行してください。
+
+これにより、新たにnodenvでnodeをインストールした時に、`default-packages` ファイルで指定された npmパッケージがデフォルトでグローバルインストールされるようになります。
+
+次に、
+``` sh
+$ nodenv default-packages install --all # これまでにインストールされたnodeのバージョンに対して適用
+```
+
+
+
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
 
@@ -152,17 +215,7 @@ $ sudo update-pepperflashplugin-nonfree --status # 確認
 ```
 Chrome で chrome://components/ を開いて Adobe Flash Player があることを確認する
 
-### 下記はanyenvで使用
 
-| 名称 |  Ubuntu  | macOS/homebrew | 
-| --- | -------- | --------------- |
-| zlib | zlib1g-dev | ※初期装備 |
-| libssl / OpenSSL | libssl-dev | openssl |
-| libffi | libffi-dev | libffi |
-| libyaml | libyaml-dev | libyaml |
-| libreadline | libreadline-dev | readline |
-| libsqlite3 | libsqlite3-dev | sqlite |
-| libbz2-dev | libbz2-dev | 不要 |
 
 各種プログラミング環境整備
 ----------------------
@@ -175,27 +228,6 @@ Chrome で chrome://components/ を開いて Adobe Flash Player があること�
 4. `~/.zshrc` の `JAVA_HOME` の設定行と、 `Oracle JDK` の `PATH` の設定行のコメントアウトを解除します。 `JAVA_HOME` については適宜ディレクトリ名を修正してください。
 5. `exec $SHELL -l` してから コマンド `javac`, `java` などが通るか確かめてください。
 
-### anyenv のセットアップ
-まず、 [riywo/anyenv](https://github.com/riywo/anyenv) を `~/.anyenv`にクローンします。
-
-``` sh
-$ git clone https://github.com/riywo/anyenv ~/.anyenv
-```
-
-1. `.zshrc` 中の「PATH ZONE」の「anyenv」のコメントアウトと, 「ANYENV ZONE」のコメントアウトを解除します。
-2. `$ exec $SHELL -l` します。
-3. `anyenv` コマンドが通るか確認します。
-4. `rbenv`, `pyenv`, `nodenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
-5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
-6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
-7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
-8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
-9. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
-10. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
-
-#### （参考までに、ビルドに必要なパッケージ一覧）
-- [rbenv, Ruby](https://github.com/rbenv/ruby-build/wiki)
-- [pyenv, Python](https://github.com/pyenv/pyenv/wiki/Common-build-problems)
 
 
 ### npm のログイン
