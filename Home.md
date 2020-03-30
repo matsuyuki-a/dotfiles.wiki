@@ -23,6 +23,33 @@ IMEとのコンフリクトを防ぐため、`Preferences` -> `Keys` -> `Key Bin
 
 Ctrl-Shift-:, Ctrl-Shift-J, Ctrl-Shift-K を追加し、この3つを `Do Not Remap Modifiers` に指定
 
+zsh
+---------------------
+下記をインストールしてください
+- zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
+- zsh-syntax-highlighting
+
+### ログインシェルをzshに変更
+
+`~/dotfiles/.zshrc` をホームディレクトリにコピーしてください。
+その後、次の手順に従い、ログインシェルを変更します。 
+
+- macOSの場合は、システム環境設定からGUIで変更してください。
+- Linuxの場合は、下記のようにしてください。 (`/usr/bin/zsh` は zshをインストールしたパスに, `matsuyuki_a` は適宜ユーザ名に読み替えてください。)
+
+``` sh
+$ sudo chsh -s /usr/bin/zsh matsuyuki_a
+```
+
+変更後、PCを再起動してください。
+
+#### Bash on Windows の場合
+http://qiita.com/yutaszk/items/ca0425456b5027d2ee0e
+
+### zsh-syntax-highlighiting の設定
+`.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
+
+
 anyenv のセットアップ
 ----------------------
 anyenv をインストールする前に、下記パッケージをインストールしてください。
@@ -129,8 +156,6 @@ anyenv, nodenv, vscode, neovim の設定が完了していることを確認し�
 ディストロやOSが違う場合は適当に読み替えてください。
 
 - git
-- zsh (macOSの場合、デフォで `/bin/zsh` が入っているので、新規に入れる必要はない)
-- zsh-syntax-highlighting
 - tmux
 - curl
 
@@ -160,45 +185,6 @@ $ cp ~/dotfiles/.npmrc ~
 ```
 
 名前とメールアドレスを変更する必要がある場合は変更してください。
-
-
-Vim関連のセットアップ
---------------------
-
-### Vimのバックアップ/UNDO記録用ディレクトリの作成
-
-`dotfiles` に含まれている `.vimrc` は、 バックアップファイルを `~/.vim-backup-undo/backup` に、
-UNDOファイルを `/.vim-backup-undo/undo` 作成します。　これを作成するため、　リポジトリ `dotfiles`
-に含まれている `./make-backup-dir.sh` を実行してください。
-
-### VimにNeoBundleをインストール
-
-1. [Shougo/neobundle.vim](https://github.com/Shougo/neobundle.vim) をインストールします。
-2. コンソールに出てきた内容は無視して、 `~/dotfiles/.vimrc` をホームディレクトリにコピーします。
-3. Vimを起動します。 Install bundles now? と聞かれるので。 `y` と答えます。
-4. プラグインのインストールが始まるのでしばらく待ちます。
-5. 終わったら `:q` で抜けます。
-
-ログインシェルをzshに変更
--------------------------
-`~/dotfiles/.zshrc` をホームディレクトリにコピーしてください。
-その後、次の手順に従い、ログインシェルを変更します。 
-
-- macOSの場合は、システム環境設定からGUIで変更してください。
-- Linuxの場合は、下記のようにしてください。 (`/usr/bin/zsh` は zshをインストールしたパスに, `matsuyuki_a` は適宜ユーザ名に読み替えてください。)
-
-``` sh
-$ sudo chsh -s /usr/bin/zsh matsuyuki_a
-```
-
-変更後、PCを再起動してください。
-
-## Bash on Windows の場合
-http://qiita.com/yutaszk/items/ca0425456b5027d2ee0e
-
-zsh-syntax-highlighiting の設定
--------------------------------
-`.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
 
 tmuxの設定
 -------------------------
