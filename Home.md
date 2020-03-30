@@ -250,7 +250,8 @@ OpenJDK のセットアップ
 4. `~/.zshrc` の `JAVA_HOME` の設定行と、 `Oracle JDK` の `PATH` の設定行のコメントアウトを解除します。 `JAVA_HOME` については適宜ディレクトリ名を修正してください。
 5. `exec $SHELL -l` してから コマンド `javac`, `java` などが通るか確かめてください。
 
-### npm のログイン
+npm のログイン
+------------------
 ``` sh
 $ npm adduser
 ```
