@@ -95,7 +95,6 @@ Visual Studio Code
 - GUI環境であれば、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
   - extension: `Remote - SSH` をインストールしてください
   - extension: `Vim` をインストールしてください
-  - dotfiles 内に入り `./install-vscode-settings.sh` を実行してください。
 
 ### Windows Subsystem on Linux もしくは Windows から Hyper-V 上の Linux を操作する環境を整備する場合
 - ホストマシンとなるWindowsに、[Visual Studio Code](https://code.visualstudio.com/) をインストールしてください。
@@ -108,6 +107,9 @@ Visual Studio Code
 ### その他
 - IME切り替えを Alt + \` に割り当てている場合、メニューバーの設定を custom -> native に変更すると改善することがあります
 
+各種設定ファイルの配置・ディレクトリ作成
+------------------------------------
+anyenv, nodenv, vscode, neovim の設定が完了していることを確認して `bootstrap.sh` を実行してください。
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
