@@ -41,7 +41,21 @@ zsh
 $ sudo chsh -s /usr/bin/zsh matsuyuki_a
 ```
 
+
 変更後、PCを再起動してください。
+
+#### chshが失敗する場合
+```
+chsh: PAM authentication failed
+```
+と出て失敗する場合は `/etc/pam.d/chsh` の 
+```
+auth required pam_shells.so
+```
+の行を下記のようにコメントアウトするとうまくいく場合があります。
+```
+# auth required pam_shells.so
+```
 
 ### zsh-syntax-highlighiting の設定
 `.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
