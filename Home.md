@@ -4,9 +4,35 @@ PC環境構築
 
 - macOS
 - Ubuntu
-- Windows + Ubuntu on Windows Subsystem for Linux
+- Windows + Ubuntu on Windows Subsystem for Linux (WSL2)
 
 **ここに書かれている内容については、内容の一切を保証しません。**
+
+WSLの場合の下準備
+---------------------------------
+1. `/etc/wsl.conf` を開いて（なければ作る）、下記の内容を書いて保存してください
+
+```
+[interop]
+appendWindowsPath = false 
+```
+
+2. PowerShell を開き、WSLを終了させるコマンドを打ちます
+※ `PS>` はプロンプト部分です
+```ps1
+PS> wsl --shutdown
+```
+
+3. WSLを再起動します
+```ps1
+PS> wsl
+```
+
+4. WSLの方のシェルで `$PATH` を確認し、 `/mnt`から始まるパスが巻き込まれていないことを確認します
+
+※これをやらないと node が Windows にもインストールされている場合に anyenv(nodenv)のnodeとWindowsのnodeが競合してとてもめんどくさいことになる
+
+wsl.conf の他の設定は、Microsoft謹製の [Manage and configure Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/wsl-config#set-wsl-launch-settings) というページによくまとまっているので、必要があれば参照してください。
 
 macOSの場合の下準備
 ---------------------------------
