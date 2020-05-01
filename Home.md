@@ -166,6 +166,14 @@ NeoVimのインストール
 ### インストール
 NeoVim をインストールしてください。
 
+※ Ubuntu (やDebianも?)で `apt install neovim` でインストール neovim は古い (2020-05-01現在) なので、[公式からバイナリを落として](https://github.com/neovim/neovim/releases/tag/stable) `/usr/local/bin` に入れることをおすすめする。
+
+.tar.gz を解凍すると `bin` と `share` が入っているので、下記で突っ込む
+``` sh
+$ sudo rsync -av bin /usr/local
+$ sudo rsync -av share /usr/local
+```
+
 ### dein.vim のインストール
 下記を実行してください
 
