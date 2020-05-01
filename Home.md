@@ -132,7 +132,7 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
 6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
 7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
-8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
+8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` と `neovim` をインストールしてください。
 9. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
 10. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
 
@@ -207,6 +207,8 @@ Visual Studio Code
 各種設定ファイルの配置・ディレクトリ作成
 ------------------------------------
 anyenv, nodenv, vscode, neovim の設定が完了していることを確認して `bootstrap.sh` を実行してください。
+
+neovim で `:checkhealth` を実行し、ruby, python, node の各providerが正しくセットされていることを確認してください。コピーされる `init.vim` では rbenv, pyenv, nodenvをこの手順書に書いてあるとおりにセットアップされていることを前提に書いてあります。また、rbenv, nodenv はインストールしたバージョンをハードコードしている部分があるので、適宜バージョン番号を書き換えてください。
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
