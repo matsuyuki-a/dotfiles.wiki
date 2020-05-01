@@ -81,7 +81,7 @@ anyenv をインストールする前に、下記パッケージをインスト�
 | libsqlite3 | libsqlite3-dev | sqlite |
 | libbz2-dev | libbz2-dev | 不要 |
 
-注) 環境によってはGCCがインストールされていないことがあるので各envのセットアップでこけたら入れてください。、
+注) 環境によってはGCC, makeがインストールされていないことがあるので各envのセットアップでこけたら入れてください。、
 
 #### （参考までに、ビルドに必要なパッケージ一覧）
 - [rbenv, Ruby](https://github.com/rbenv/ruby-build/wiki)
