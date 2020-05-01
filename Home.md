@@ -57,6 +57,12 @@ auth required pam_shells.so
 # auth required pam_shells.so
 ```
 
+#### 余談: WSLでシェルを切り替えて、[Hyper](https://hyper.is) で利用する場合
+設定ファイル `hyper.js` で `shell` の項目 が `C:\\Windows\\System32\\bash.exe` のままだと bashが起動してしまうので、
+`C:\\Windows\\System32\\wsl.exe` にするとログインシェルが起動するようになります。
+
+(`shellArgs` に引数を設定している場合は何も与えず `shellArgs: []` とする必要があると思います)
+
 ### zsh-syntax-highlighiting の設定
 `.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
 
