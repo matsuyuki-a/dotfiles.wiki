@@ -1,5 +1,10 @@
-*nix環境構築
+PC環境構築
 ============
+このWikiでは、下記のような環境の構築を行います。
+
+- macOS
+- Ubuntu
+- Windows + Ubuntu on Windows Subsystem for Linux
 
 **ここに書かれている内容については、内容の一切を保証しません。**
 
