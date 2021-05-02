@@ -309,17 +309,6 @@ $ brew install reattach-to-user-namespace
 | yarn | [yarn:リポジトリの追加が必要](https://yarnpkg.com/ja/docs/install#debian-stable) | `$ brew install yarn --ignore-dependencies` |
 <!-- (CentOSは, epel-releaseを入れてからdocker-ioをインストール) -->
 
-### pepperflashの設定作業 (Linux上Chromeのみ)
-``` sh
-$ sudo update-pepperflashplugin-nonfree --install
-$ sudo update-pepperflashplugin-nonfree --status # 確認
-```
-Chrome で chrome://components/ を開いて Adobe Flash Player があることを確認する
-
-
-
-
-
 
 OpenJDK のセットアップ
 --------------------------
