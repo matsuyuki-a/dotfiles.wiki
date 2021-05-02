@@ -299,7 +299,6 @@ $ brew install reattach-to-user-namespace
 | exFAT対応 | exfat-fuse exfat-utils | 不要 |
 | Firefox | firefox | 公式からダウンロードしてください。 |
 | Chrome / Chromium | chromium-browser | 公式からダウンロードしてください。 |
-| Flash Player | pepperflashplugin-nonfree を導入後、設定作業。 | 公式からダウンロードしてください。 | 
 | Gimp | gimp | `$ brew cask install gimp` |
 | Fcitx | fcitx | 不要 |
 | Mozc / Google 日本語入力 | mozc-server fcitx-mozc mozc-utils-gui | 公式からダウンロードしてください。 |
