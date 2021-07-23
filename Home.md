@@ -179,7 +179,7 @@ NeoVimのインストール
 ### インストール
 NeoVim をインストールしてください。
 
-※ Ubuntu (やDebianも?)で `apt install neovim` でインストール neovim は古い (2020-05-01現在) なので、[公式からバイナリを落として](https://github.com/neovim/neovim/releases/tag/stable) `/usr/local/bin` に入れることをおすすめする。
+※ Ubuntu (やDebianも?)で `apt install neovim` でインストール neovim は古い (2021-07-23現在) なので、[公式からバイナリを落として](https://github.com/neovim/neovim/releases/tag/stable) `/usr/local/bin` に入れることをおすすめする。
 
 .tar.gz を解凍すると `bin`, `lib` と `share` が入っているので、下記で突っ込む
 ``` sh
