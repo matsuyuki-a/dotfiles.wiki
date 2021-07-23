@@ -276,15 +276,14 @@ $ brew install reattach-to-user-namespace
 
 | 名称 |  Ubuntu  | macOS/homebrew | 
 | --- | -------- | --------------- |
-| GCC | gcc      | gcc ※ XCodeの「`gcc`」(中身は `clang` ) と区別するためエイリアス設定必要。   |
-| GDB | gdb      | gdb ※ XCodeの「`gdb`」(中身は `lldb` )と区別するためエイリアス設定必要。[さらに要署名](http://qiita.com/takahashim/items/204ffa698afe09bd4e28)。|
+| GCC | gcc      | 【XCode の clang で事足りる場合はスキップ可】gcc ※ XCodeの「`gcc`」(中身は `clang` ) と区別するためエイリアス設定必要。   |
+| GDB | gdb      | 【XCode の lldb で事足りる場合はスキップ可】gdb ※ XCodeの「`gdb`」(中身は `lldb` )と区別するためエイリアス設定必要。[さらに要署名](http://qiita.com/takahashim/items/204ffa698afe09bd4e28)。|
 | Make | make    | ※ XCodeに同梱。 |
 | autoconf | autoconf | autoconf |
 | automake | automake | automake |
 | nkf | nkf | nkf |
 | OpenSSH (Client) | openssh-client | ※初期装備 |
 | TeX Live | texlive | ※ [MacTeX](http://www.tug.org/mactex/) を導入してください。 |
-| sl | sl | sl | 
 | tig | tig | tig | 
 | exFAT対応 | exfat-fuse exfat-utils | 不要 |
 | Firefox | firefox | 公式からダウンロードしてください。 |
@@ -299,6 +298,8 @@ $ brew install reattach-to-user-namespace
 | yarn | [yarn:リポジトリの追加が必要](https://yarnpkg.com/ja/docs/install#debian-stable) | `$ brew install yarn --ignore-dependencies` |
 <!-- (CentOSは, epel-releaseを入れてからdocker-ioをインストール) -->
 
+※ golang 版 docker compose 登場に伴い、 (python版の) docker-compose を個別に入れる必要はなくなりました。
+golang 版で不具合が出る場合は  `docker-compose` を個別にインストールしてください。
 
 OpenJDK のセットアップ
 --------------------------
