@@ -181,9 +181,10 @@ NeoVim をインストールしてください。
 
 ※ Ubuntu (やDebianも?)で `apt install neovim` でインストール neovim は古い (2020-05-01現在) なので、[公式からバイナリを落として](https://github.com/neovim/neovim/releases/tag/stable) `/usr/local/bin` に入れることをおすすめする。
 
-.tar.gz を解凍すると `bin` と `share` が入っているので、下記で突っ込む
+.tar.gz を解凍すると `bin`, `lib` と `share` が入っているので、下記で突っ込む
 ``` sh
 $ sudo rsync -av bin /usr/local
+$ sudo rsync -av lib /usr/local
 $ sudo rsync -av share /usr/local
 ```
 
@@ -195,17 +196,6 @@ curl https://raw.githubusercontent.com/Shougo/dein.vim/master/bin/installer.sh >
 # For example, we just use `~/.cache/dein` as installation directory
 sh ./installer.sh ~/.cache/dein
 ```
-
-### nvim-typescript の動作確認
-NeoVim を起動するとプラグインのインストールが開始されます。
-
-次に、拡張子が `.ts` のファイルを開きエラーが出ないことを確認してください。エラーが出る場合は
-
-``` sh
-$ npm i -g npm
-``` 
-
-した後に、 NeoVim で　`:UpdateRemotePlugins` を実行してください。
 
 Visual Studio Code
 ---------------------------------
