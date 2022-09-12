@@ -146,13 +146,14 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 1. `.zshrc` 中の「PATH ZONE」の「anyenv」のコメントアウトと, 「ANYENV ZONE」のコメントアウトを解除します。
 2. `$ exec $SHELL -l` します。
 3. `anyenv` コマンドが通るか確認します。
-4. `rbenv`, `pyenv`, `nodenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
-5. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
-6. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
-7. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
-8. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` と `neovim` をインストールしてください。
-9. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
-10. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
+4. `anyenv install --init` を実行してください。
+5. `rbenv`, `pyenv`, `nodenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
+6. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
+7. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
+8. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
+9. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` と `neovim` をインストールしてください。
+10. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
+11. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
 
 ### pyenv-virtualenv のセットアップ
 neovim で使うため、pyenv-virtualenv をセットアップします。
