@@ -287,7 +287,7 @@ $ brew install reattach-to-user-namespace
 | exFAT対応 | exfat-fuse exfat-utils | 不要 |
 | Firefox | firefox | 公式からダウンロードしてください。 |
 | Chrome / Chromium | chromium-browser | 公式からダウンロードしてください。 |
-| Gimp | gimp | `$ brew cask install gimp` |
+| Gimp | gimp | `$ brew install --cask gimp` |
 | Fcitx | fcitx | 不要 |
 | Mozc / Google 日本語入力 | mozc-server fcitx-mozc mozc-utils-gui | 公式からダウンロードしてください。 |
 | 7zip | p7zip-full | 公式からダウンロードしてください。 |
