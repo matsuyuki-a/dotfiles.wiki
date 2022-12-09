@@ -118,21 +118,12 @@ auth required pam_shells.so
 
 anyenv のセットアップ
 ----------------------
-anyenv をインストールする前に、下記パッケージをインストールしてください。
+anyenv をインストールする前に、下記 Wiki を参考にパッケージをインストールしてください。
 
-| 名称 |  Ubuntu, Debian  | macOS/homebrew | 
-| --- | -------- | --------------- |
-| zlib | zlib1g-dev | ※初期装備 |
-| libssl / OpenSSL | libssl-dev | openssl |
-| libffi | libffi-dev | libffi |
-| libyaml | libyaml-dev | libyaml |
-| libreadline | libreadline-dev | readline |
-| libsqlite3 | libsqlite3-dev | sqlite |
-| libbz2-dev | libbz2-dev | 不要 |
+- https://github.com/pyenv/pyenv/wiki
 
 注) 環境によってはGCC, makeがインストールされていないことがあるので各envのセットアップでこけたら入れてください。
 
-注) Ubuntu, Debian で必要な場合は liblzma-dev や tk-dev も入れておくといいです。
 
 #### （参考までに、ビルドに必要なパッケージ一覧）
 - [rbenv, Ruby](https://github.com/rbenv/ruby-build/wiki)
