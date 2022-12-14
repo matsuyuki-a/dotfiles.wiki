@@ -228,6 +228,7 @@ neovim で `:checkhealth` を実行し、ruby, python, node の各providerが正
 
 - git
 - tmux
+- tmuxinator
 - curl
 
 SSH鍵の生成
