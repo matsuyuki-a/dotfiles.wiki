@@ -297,7 +297,7 @@ $ npm adduser
 下記は公式サイトからDLして、インストールしてください。
 - [Slack](https://slack.com/downloads/)
 - [Discord](https://discordapp.com/)
-- [IntelliJ IDEA](https://www.jetbrains.com/idea/) Community
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/) Community (ライセンスがある場合はUltimate)
 - [Eclipse](https://www.eclipse.org/downloads/) JavaEE (必要に応じて)
 
 その他のdotfileの調整
