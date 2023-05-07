@@ -160,57 +160,16 @@ $ git clone https://github.com/riywo/anyenv ~/.anyenv
 6. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
 7. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
 8. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
-9. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` と `neovim` をインストールしてください。
+9. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
 10. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
 11. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
 
-### pyenv-virtualenv のセットアップ
-neovim で使うため、pyenv-virtualenv をセットアップします。
-
-``` sh
-$ git clone https://github.com/pyenv/pyenv-virtualenv.git $(pyenv root)/plugins/pyenv-virtualenv
-# 本来はここで `eval $(pyenv virtualenv-init -)` を zshrc に書き込む必要があるが、すでにdotfilesで準備されているので省略
-$ pyenv virtualenv (インストールしたpython2のバージョン番号) neovim2
-$ pyenv activate neovim2
-$ pip2 install neovim
-
-$ pyenv virtualenv (インストールしたpython3のバージョン番号) neovim3
-$ pyenv activate neovim3
-$ pip install neovim
-```
 
 ### nodenv のデフォルトインストールのセットアップ
 ``` sh
 $ nodenv default-packages install --all # これまでにインストールされたnodeのバージョンに対して最初からほしいnpmパッケージをインストール
 ```
 を実行してください。
-
-NeoVimのインストール
----------------------------------
-
-### Linux の場合の事前準備
-`xsel`, `xselect` をインストールしてください。
-
-### インストール
-NeoVim をインストールしてください。
-
-※ Ubuntu (やDebianも?)で `apt install neovim` でインストール neovim は古い (2021-07-23現在) なので、[公式からバイナリを落として](https://github.com/neovim/neovim/releases/tag/stable) `/usr/local/bin` に入れることをおすすめする。
-
-.tar.gz を解凍すると `bin`, `lib` と `share` が入っているので、下記で突っ込む
-``` sh
-$ sudo rsync -av bin /usr/local
-$ sudo rsync -av lib /usr/local
-$ sudo rsync -av share /usr/local
-```
-
-### dein.vim のインストール
-下記を実行してください
-
-```sh
-curl https://raw.githubusercontent.com/Shougo/dein.vim/master/bin/installer.sh > installer.sh
-# For example, we just use `~/.cache/dein` as installation directory
-sh ./installer.sh ~/.cache/dein
-```
 
 Visual Studio Code
 ---------------------------------
@@ -232,9 +191,8 @@ Visual Studio Code
 
 各種設定ファイルの配置・ディレクトリ作成
 ------------------------------------
-anyenv, nodenv, vscode, neovim の設定が完了していることを確認して `bootstrap.sh` を実行してください。
+anyenv, nodenv, vscode, の設定が完了していることを確認して `bootstrap.sh` を実行してください。
 
-neovim で `:checkhealth` を実行し、ruby, python, node の各providerが正しくセットされていることを確認してください。コピーされる `init.vim` では rbenv, pyenv, nodenvをこの手順書に書いてあるとおりにセットアップされていることを前提に書いてあります。また、rbenv, nodenv はインストールしたバージョンをハードコードしている部分があるので、適宜バージョン番号を書き換えてください。
 
 パッケージ導入その1 (dotfilesが絡みそうなもの)
 ----------------------------------
