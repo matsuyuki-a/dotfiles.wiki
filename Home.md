@@ -10,6 +10,14 @@ PC環境構築
 
 WSLの場合の下準備
 ---------------------------------
+管理者モードで Powershell を開いて
+```ps1
+PS> wsl --install
+```
+
+以下は古い手順
+<details>
+
 ### WSL を WSL2 に変換する
 ```ps1
 PS> wsl -l -v
@@ -21,6 +29,8 @@ PS> wsl --set-version (変換したいOS) 2
 ```
 
 で変換する。
+
+</details>
 
 ### Windows の PATH を除外するようにする
 1. `/etc/wsl.conf` を開いて（なければ作る）、下記の内容を書いて保存してください
