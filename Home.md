@@ -173,6 +173,12 @@ $ git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.13.1
 3. `asdf global ____ 【バージョン名】`
 4. `exec $SHELL -l`
 
+#### Python2 と Python3 を共存させたいとき
+
+Python2 はサポートが終了しているため、基本的には設定不要と思われますが、どうしてもという場合は以下に従って設定してください。
+
+https://github.com/asdf-community/asdf-python#using-multiple-versions-of-python
+
 Visual Studio Code
 ---------------------------------
 ### 通常の場合
