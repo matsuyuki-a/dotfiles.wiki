@@ -59,7 +59,7 @@ PS> wsl
 
 4. WSLの方のシェルで `$PATH` を確認し、 `/mnt`から始まるパスが巻き込まれていないことを確認します
 
-※これをやらないと node が Windows にもインストールされている場合に anyenv(nodenv)のnodeとWindowsのnodeが競合してとてもめんどくさいことになる
+※これをやらないと node が Windows にもインストールされている場合に asdfのnodeとWindowsのnodeが競合してとてもめんどくさいことになる
 
 wsl.conf の他の設定は、Microsoft謹製の [Manage and configure Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/wsl-config#set-wsl-launch-settings) というページによくまとまっているので、必要があれば参照してください。
 
@@ -132,44 +132,46 @@ auth required pam_shells.so
 `.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
 
 
-anyenv のセットアップ
+asdf のセットアップ
 ----------------------
-anyenv をインストールする前に、下記 Wiki を参考にパッケージをインストールしてください。
-
+asdf をインストールする前に、下記 Wiki を参考にパッケージをインストールしてください。
+- https://github.com/rbenv/ruby-build/wiki#suggested-build-environment
 - https://github.com/pyenv/pyenv/wiki
 
 注) 環境によってはGCC, makeがインストールされていないことがあるので各envのセットアップでこけたら入れてください。
 
 
 #### （参考までに、ビルドに必要なパッケージ一覧）
-- [rbenv, Ruby](https://github.com/rbenv/ruby-build/wiki)
-- [pyenv, Python](https://github.com/pyenv/pyenv/wiki/Common-build-problems)
+- [Ruby](https://github.com/rbenv/ruby-build/wiki)
+- [Python](https://github.com/pyenv/pyenv/wiki#suggested-build-environment)
 
-まず、 [riywo/anyenv](https://github.com/riywo/anyenv) を `~/.anyenv`にクローンします。
+### asdf のインストール
+※ このページでは Homwbrew を使わないやり方で記述しています。
 
-### anyenv, nodenv, rbenv, pyenv のセットアップ
-``` sh
-$ git clone https://github.com/riywo/anyenv ~/.anyenv
+https://asdf-vm.com/guide/getting-started.html
+
+バージョンは適宜最新に読み替えてください
+```sh
+$ git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.13.1
 ```
 
-1. `.zshrc` 中の「PATH ZONE」の「anyenv」のコメントアウトと, 「ANYENV ZONE」のコメントアウトを解除します。
-2. `$ exec $SHELL -l` します。
-3. `anyenv` コマンドが通るか確認します。
-4. `anyenv install --init` を実行してください。
-5. `rbenv`, `pyenv`, `nodenv` `goenv` は非常によく使うので、セットアップします。4つとも同文なので、`__env`と表記します。
-6. `$ anyenv install __env` します。 終わったら各__env実行前に `$ exec $SHELL -l`しておきましょう。
-7. `$ __env install --list` で導入できるバージョンの一覧を表示。一番新しいやつを `$__env install (バージョン)`でインストールします。 ※Rubyは時間がかかるので注意!!
-8. `$__env global (バージョン)` でグローバルで使用するバージョンをセットします。 `pyenv` は、 バージョンを `python` コマンドで使用するバージョン, `python3` コマンドで使用するバージョン, `python2` コマンドで使用するバージョンの順で空白区切りで与えてください。
-9. `$ gem install bundler` にて、指定したrubyのバージョンに対して `bundler` をインストールしてください。
-10. 環境変数 `$GOPATH` を設定します。`.zshrc` の `GOPATH` の行をコメントアウト解除してください.
-11. `$GOPATH` のディレクトリを作ります. 例では` ~/go` に作ることになっています. 例の通りにするには, `mkdir ~/go` するか 添付の `make-go-dir.sh` を実効してください.
+.zshrc の　`. "$HOME/.asdf/asdf.sh"` のコメントアウトを解除します。
 
 
-### nodenv のデフォルトインストールのセットアップ
-``` sh
-$ nodenv default-packages install --all # これまでにインストールされたnodeのバージョンに対して最初からほしいnpmパッケージをインストール
-```
-を実行してください。
+### nodejs, ruby, python, golang 各プラグインのインストールと設定
+`___` の部分は各プラグイン(nodejs, ruby, python, golang) に読み替えてください
+
+1. `asdf plugin install ____`
+2. `asdf install ____ latest`
+3. `asdf global ____ latest`
+4. `exec $SHELL -l`
+
+#### 最新版以外をインストールしたいとき
+
+1. `asdf list all ____` でバージョン一覧を表示
+2. `asdf install ____ 【バージョン名】`
+3. `asdf global ____ 【バージョン名】`
+4. `exec $SHELL -l`
 
 Visual Studio Code
 ---------------------------------
