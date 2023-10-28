@@ -161,7 +161,7 @@ $ git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.13.1
 ### nodejs, ruby, python, golang 各プラグインのインストールと設定
 `___` の部分は各プラグイン(nodejs, ruby, python, golang) に読み替えてください
 
-1. `asdf plugin install ____`
+1. `asdf plugin add ____`
 2. `asdf install ____ latest`
 3. `asdf global ____ latest`
 4. `exec $SHELL -l`
