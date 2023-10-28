@@ -320,3 +320,11 @@ $ npm adduser
 環境に合わせてプリンタのドライバを導入する.
 
 参考: [EPSONのLinuxドライバ検索](http://download.ebz.epson.net/dsc/search/01/search/?LG2=JA&OSC=LX)
+
+Crostini環境でIME入力できるようにする
+--------------------
+ChromeOS 内の Linux (Crostini) 環境でIMEのセットアップをするのに以下の手続きが必要。
+※ Experimental なので注意
+
+https://qiita.com/Daru-IBN5100/items/a32cb35238bd968d2a4b
+ 
