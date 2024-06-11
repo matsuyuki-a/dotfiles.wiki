@@ -251,13 +251,23 @@ $ brew install reattach-to-user-namespace
 1. `.tmux.conf` を`~/dotfiles` からホームディレクトリにコピーします。
 2. `.tmux.conf` を開き、ステータスラインの色を好みのものにします。macOS sierra以上の場合はreattach〜が書かれている行のコメントを外します。
 
+Ubuntu 日本語関連パッケージの導入
+-----------------
+Ubuntu の場合、下記手順で `ubuntu-default-ja` パッケージを導入してください。（[Ubuntu 日本語 Remix休止](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)に伴う対応です）
+
+```sh
+$ sudo wget https://www.ubuntulinux.jp/sources.list.d/noble.sources -O /etc/apt/sources.list.d/ubuntu-ja.sources
+$ sudo apt -U upgrade
+$ sudo apt install ubuntu-defaults-ja
+```
+
 その他必要なパッケージを導入
 -----------------
 
 * 追加予定: CentOS (+EPEL+REMI), OpenSUSE, Arch, Windows (chocolatey)
 
 | 名称 |  Ubuntu  | macOS/homebrew | 
-| --- | -------- | --------------- |
+| --- | -------- | --------------- | 
 | GCC | gcc      | 【XCode の clang で事足りる場合はスキップ可】gcc ※ XCodeの「`gcc`」(中身は `clang` ) と区別するためエイリアス設定必要。   |
 | GDB | gdb      | 【XCode の lldb で事足りる場合はスキップ可】gdb ※ XCodeの「`gdb`」(中身は `lldb` )と区別するためエイリアス設定必要。[さらに要署名](http://qiita.com/takahashim/items/204ffa698afe09bd4e28)。|
 | Make | make    | ※ XCodeに同梱。 |
