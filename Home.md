@@ -253,7 +253,7 @@ $ brew install reattach-to-user-namespace
 
 Ubuntu 日本語関連パッケージの導入
 -----------------
-Ubuntu の場合、下記手順で `ubuntu-default-ja` パッケージを導入してください。（[Ubuntu 日本語 Remix休止](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)に伴う対応です）
+Ubuntu の場合、下記手順で `ubuntu-default-ja` パッケージを導入してください。（[Ubuntu 日本語 Remix 休止](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)に伴う対応です）
 
 ```sh
 $ sudo wget https://www.ubuntulinux.jp/sources.list.d/noble.sources -O /etc/apt/sources.list.d/ubuntu-ja.sources
