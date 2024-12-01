@@ -277,7 +277,6 @@ $ sudo apt install ubuntu-defaults-ja
 | OpenSSH (Client) | openssh-client | ※初期装備 |
 | TeX Live | texlive | ※ [MacTeX](http://www.tug.org/mactex/) を導入してください。 |
 | tig | tig | tig | 
-| exFAT対応 | exfat-fuse exfat-utils | 不要 |
 | Firefox | firefox | 公式からダウンロードしてください。 |
 | Chrome / Chromium | chromium-browser | 公式からダウンロードしてください。 |
 | Gimp | gimp | `$ brew install --cask gimp` |
