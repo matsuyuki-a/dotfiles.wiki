@@ -140,7 +140,7 @@ mise のセットアップ
 $ curl https://mise.run | sh
 ```
 
-`.zshrc` の MISE ZONE の eval～のコメントアウトを解除
+`.zshrc` の MISE ZONE の eval～のコメントアウトを解除し、 `exec $SHELL -l`
 
 asdf のセットアップ
 ----------------------
