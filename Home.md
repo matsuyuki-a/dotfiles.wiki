@@ -164,9 +164,12 @@ $ mise ls-remote node
 のバージョンを控えておく
 
 ### インストール
-```sh
-$ mise 
+以下はnode 24.15.0 の例。言語とバージョンは適当に書き換える。バージョンは先程控えたもの。
 
+```sh
+$ mise install node@24.15.0
+$ mise use -g node@24.15.0
+```
 
 
 asdf のセットアップ
