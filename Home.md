@@ -212,7 +212,7 @@ anyenv, nodenv, vscode, の設定が完了していることを確認して `boo
 - tmuxinator
 - curl
 
-SSH鍵の生成
+SSH鍵の生成（必要な場合）
 -------------------
 
 GitHub, 管理している各サーバに公開鍵を登録します。
