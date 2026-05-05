@@ -160,7 +160,7 @@ $ mise ls-remote node
 
 - node は LTSの最新
 - ruby は最新
-- python は3系の最新
+- python は3系の stable 最新
 - go は最新
 - java は最新 (OpenJDK がインストールされます)
 
