@@ -148,9 +148,9 @@ $ curl https://mise.run | sh
 以下は node の例。他も同様にセットアップする
 
 #### ビルドに必要なパッケージ一覧
-事前に入れておく
-- [Ruby](https://github.com/rbenv/ruby-build/wiki)
-- [Python](https://github.com/pyenv/pyenv/wiki#suggested-build-environment)
+インストール先の環境を確認の上、mise からインストールするより前にに入れておく
+- [ruby の場合](https://github.com/rbenv/ruby-build/wiki)
+- [python の場合](https://github.com/pyenv/pyenv/wiki#suggested-build-environment)
 
 #### インストールできるバージョンの確認
 
