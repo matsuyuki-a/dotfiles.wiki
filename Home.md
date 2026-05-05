@@ -148,6 +148,7 @@ $ curl https://mise.run | sh
 以下は node の例。他も同様にセットアップする
 
 #### ビルドに必要なパッケージ一覧
+事前に入れておく
 - [Ruby](https://github.com/rbenv/ruby-build/wiki)
 - [Python](https://github.com/pyenv/pyenv/wiki#suggested-build-environment)
 
