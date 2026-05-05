@@ -157,9 +157,7 @@ $ mise ls-remote node
 - ruby は最新
 - python は3系の最新
 - go は最新
-  - `GOPATH` は不要になったので特に設定しない
 - java は最新 (OpenJDK がインストールされます)
-  - `JAVA_HOME` は自動で設定されるので手動では設定しない
 
 のバージョンを控えておく
 
@@ -171,53 +169,9 @@ $ mise install node@24.15.0
 $ mise use -g node@24.15.0
 ```
 
-
-asdf のセットアップ
-----------------------
-asdf をインストールする前に、下記 Wiki を参考にパッケージをインストールしてください。
-- https://github.com/rbenv/ruby-build/wiki#suggested-build-environment
-- https://github.com/pyenv/pyenv/wiki
-
-注) 環境によってはGCC, makeがインストールされていないことがあるので各envのセットアップでこけたら入れてください。
-
-
-#### （参考までに、ビルドに必要なパッケージ一覧）
-- [Ruby](https://github.com/rbenv/ruby-build/wiki)
-- [Python](https://github.com/pyenv/pyenv/wiki#suggested-build-environment)
-
-### asdf のインストール
-※ このページでは Homwbrew を使わないやり方で記述しています。
-
-https://asdf-vm.com/guide/getting-started.html
-
-バージョンは適宜最新に読み替えてください
-```sh
-$ git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.13.1
-```
-
-.zshrc の　`. "$HOME/.asdf/asdf.sh"` のコメントアウトを解除します。
-
-
-### nodejs, ruby, python, golang 各プラグインのインストールと設定
-`___` の部分は各プラグイン(nodejs, ruby, python, golang) に読み替えてください
-
-1. `asdf plugin add ____`
-2. `asdf install ____ latest`
-3. `asdf global ____ latest`
-4. `exec $SHELL -l`
-
-#### 最新版以外をインストールしたいとき
-
-1. `asdf list all ____` でバージョン一覧を表示
-2. `asdf install ____ 【バージョン名】`
-3. `asdf global ____ 【バージョン名】`
-4. `exec $SHELL -l`
-
-#### Python2 と Python3 を共存させたいとき
-
-Python2 はサポートが終了しているため、基本的には設定不要と思われますが、どうしてもという場合は以下に従って設定してください。
-
-https://github.com/asdf-community/asdf-python#using-multiple-versions-of-python
+### その他
+- go: `GOPATH` は不要になったので特に設定しない
+- java: `JAVA_HOME` は自動で設定されるので手動では設定しない
 
 Visual Studio Code
 ---------------------------------
