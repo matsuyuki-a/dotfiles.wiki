@@ -140,7 +140,34 @@ mise のセットアップ
 $ curl https://mise.run | sh
 ```
 
-`.zshrc` の MISE ZONE の eval～のコメントアウトを解除し、 `exec $SHELL -l`
+を実行します。
+
+`.zshrc` の MISE ZONE の eval～のコメントアウトを解除し、 `exec $SHELL -l` し、 `mise` コマンドが通ることを確認します。
+
+## node, ruby, python, go, java のセットアップ
+以下は node の例。他も同様にセットアップする
+
+### インストールできるバージョンの確認
+
+```sh
+$ mise ls-remote node
+```
+
+- node は LTSの最新
+- ruby は最新
+- python は3系の最新
+- go は最新
+  - `GOPATH` は不要になったので特に設定しない
+- java は最新 (OpenJDK がインストールされます)
+  - `JAVA_HOME` は自動で設定されるので手動では設定しない
+
+のバージョンを控えておく
+
+### インストール
+```sh
+$ mise 
+
+
 
 asdf のセットアップ
 ----------------------
