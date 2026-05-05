@@ -132,6 +132,16 @@ auth required pam_shells.so
 `.zshrc` の zsh-syntax-highlighiting の項目のコメントを外してください。また、 `source` コマンドが読む先を `zsh-syntax-highlighting` がインストールされたディレクトリ中の `.zsh` ファイルを読むように変更してください。
 
 
+mise のセットアップ
+---------------------
+念のため https://mise.run の内容を確認してから 
+
+```sh
+$ curl https://mise.run | sh
+```
+
+`.zshrc` の MISE ZONE の eval～のコメントアウトを解除
+
 asdf のセットアップ
 ----------------------
 asdf をインストールする前に、下記 Wiki を参考にパッケージをインストールしてください。
