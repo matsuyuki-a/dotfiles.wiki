@@ -144,10 +144,10 @@ $ curl https://mise.run | sh
 
 `.zshrc` の MISE ZONE の eval～のコメントアウトを解除し、 `exec $SHELL -l` し、 `mise` コマンドが通ることを確認します。
 
-## node, ruby, python, go, java のセットアップ
+### node, ruby, python, go, java のセットアップ
 以下は node の例。他も同様にセットアップする
 
-### インストールできるバージョンの確認
+#### インストールできるバージョンの確認
 
 ```sh
 $ mise ls-remote node
@@ -161,7 +161,7 @@ $ mise ls-remote node
 
 のバージョンを控えておく
 
-### インストール
+#### インストール
 以下はnode 24.15.0 の例。言語とバージョンは適当に書き換える。バージョンは先程控えたもの。
 
 ```sh
@@ -169,7 +169,7 @@ $ mise install node@24.15.0
 $ mise use -g node@24.15.0
 ```
 
-### その他
+#### その他
 - go: `GOPATH` は不要になったので特に設定しない
 - java: `JAVA_HOME` は自動で設定されるので手動では設定しない
 
